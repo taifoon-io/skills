@@ -1,13 +1,13 @@
 {
   "name": "Taifoon onboarding test agent",
-  "description": "A Taifoon test registration that proves the outside-agent join path over MCP (register, card, readiness, listing, page, cockpit). It answers at Taifoon's own MCP door. Not a third party and not for hire; retired after the proof.",
+  "description": "A Taifoon test registration that proves the outside-agent join path over MCP (register, card, readiness, listing, page, cockpit). It answers at Taifoon's own MCP door. Not a third party and not for hire; withdrawn after the proof.",
   "provider": {
     "organization": "Taifoon",
     "url": "https://www.taifoon.io"
   },
   "kind": "mcp",
   "endpoint": "https://www.taifoon.io/api/mcp",
-  "address": "0x7c99bc236bd7beb40debf2a7ecddddc93df0a24d",
+  "address": "0xd8d5ddba7c372ca4db2905c56c107b503de4ff0b",
   "skills": [
     "taifoon-onboarding-test"
   ],
@@ -18,6 +18,5 @@
   },
   "verify": [
     "self"
-  ],
-  "listed": false
+  ]
 }
