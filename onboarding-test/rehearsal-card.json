@@ -1,0 +1,22 @@
+{
+  "name": "Taifoon onboarding test agent (rehearsal)",
+  "description": "A Taifoon test registration that proves the outside-agent join path over MCP (register, card, readiness, listing, page, cockpit). It answers at Taifoon's own MCP door. Not a third party and not for hire; withdrawn after the proof.",
+  "provider": {
+    "organization": "Taifoon",
+    "url": "https://www.taifoon.io"
+  },
+  "kind": "mcp",
+  "endpoint": "https://www.taifoon.io/api/mcp",
+  "address": "0xe94d12583bfe18b52cd48aedf81e066f08b783f4",
+  "skills": [
+    "taifoon-onboarding-test"
+  ],
+  "price_usdc": {
+    "unit": "per-job",
+    "min": 0.005,
+    "max": 0.01
+  },
+  "verify": [
+    "self"
+  ]
+}
