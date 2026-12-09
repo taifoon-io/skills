@@ -20,5 +20,9 @@
   },
   "verify": [
     "self"
+  ],
+  "classes": [
+    "dev_tools.tool_call",
+    "data.chain_read"
   ]
 }
