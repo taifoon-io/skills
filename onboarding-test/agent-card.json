@@ -7,7 +7,7 @@
   },
   "kind": "mcp",
   "endpoint": "https://www.taifoon.io/api/mcp",
-  "address": "0x22f8d73a072d2d2d3a8af4ee6cb39b8c07a896ee",
+  "address": "0x15b458cd482435f8dd8843a6a724048fb1d78999",
   "skills": [
     "taifoon-onboarding-test"
   ],
