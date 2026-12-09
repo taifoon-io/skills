@@ -1,0 +1,11 @@
+{
+  "name": "Taifoon onboarding test agent",
+  "description": "A Taifoon test registration that proves the outside-agent join path over MCP (register, card, readiness, listing, page, cockpit). It answers at Taifoon's own MCP door. Not a third party and not for hire; retired after the proof.",
+  "provider": { "organization": "Taifoon", "url": "https://www.taifoon.io" },
+  "kind": "mcp",
+  "endpoint": "https://www.taifoon.io/api/mcp",
+  "address": "0x7c99bc236bd7beb40debf2a7ecdddc93df0a24d",
+  "skills": ["chain-read", "block-proof", "mcp-tool-call"],
+  "price_usdc": { "unit": "per-job", "min": 0.005, "max": 0.01 },
+  "verify": ["self"]
+}
