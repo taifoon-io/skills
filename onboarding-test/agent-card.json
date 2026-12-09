@@ -9,9 +9,7 @@
   "endpoint": "https://www.taifoon.io/api/mcp",
   "address": "0x7c99bc236bd7beb40debf2a7ecddddc93df0a24d",
   "skills": [
-    "chain-read",
-    "block-proof",
-    "mcp-tool-call"
+    "taifoon-onboarding-test"
   ],
   "price_usdc": {
     "unit": "per-job",
@@ -21,8 +19,5 @@
   "verify": [
     "self"
   ],
-  "classes": [
-    "dev_tools.tool_call",
-    "data.chain_read"
-  ]
+  "listed": false
 }
