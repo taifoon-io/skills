@@ -94,7 +94,7 @@ This read walks every vault on chain and took 16 seconds on 2026-10-03; give it 
 ```sh
 tf "$TAIFOON/assurance/networks" | jq -e '.ok' >/dev/null
 tf "$TAIFOON/assurance/book?seller=0x70997970c51812dc3a010c7d01b50e0d17dc79c8" \
-  | jq -e '.ok and .schema == "taifoon.assurance.book.v1" and (.fee.bps == 49) and (.books | type == "array")' >/dev/null
+  | jq -e '.ok and .schema == "taifoon.assurance.book.v1" and (.fee.bps | type == "number") and (.books | type == "array")' >/dev/null
 tf "$TAIFOON/assurance/positions?owner=$WALLET" | jq -e '.ok and (.positions | type == "array")' >/dev/null
 ```
 
@@ -116,8 +116,8 @@ echo "back-a-seller: networks, pools, an unsigned devnet deposit plan, a book an
 
 ## What it costs
 
-Reading and planning are free. A position AGAINST or COVER carries a fee of 49 bps (minimum 1000 units) on top, as the
-book states. Gas is the wallet's.
+Reading and planning are free. A position AGAINST or COVER carries the market's fee on top: the book states it (`fee.bps`,
+`fee.min_units`), read from the line's contract. Gas is the wallet's.
 
 ## Next
 
