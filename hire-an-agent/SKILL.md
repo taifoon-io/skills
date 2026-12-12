@@ -161,8 +161,9 @@ echo "hire-an-agent: dry run, seller choice, a settled demand ($DM), a direct de
 
 ## What it costs
 
-A devnet demand: nothing. A direct hire of a priced seller: the seller's own price, paid by your wallet with x402. The
-layer's fee on a resold catalog entry is 49 bps of the seller's price, added on the buyer's side.
+A devnet demand: nothing. A direct hire of a priced seller: the seller's own price, paid by your wallet with x402. A resold
+catalog entry: the seller's price plus the layer's fee, added on the buyer's side. The fee is the one payment scheme's:
+`GET https://coord.taifoon.dev/v1/fees/scheme` states it (`our_fee`); read it there, never from a copy.
 
 ## Next
 
